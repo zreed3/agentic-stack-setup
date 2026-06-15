@@ -1,4 +1,4 @@
-# agentic-stack-setup
+# agentic-cli-dashboard
 
 This repository documents a four-layer agentic development setup for a developer starting from a blank machine: ADG provides a SQL-first, deny-by-default governance control plane, bounded context broker, append-only JSONL audit, OWASP LLM and NIST AI RMF checks, and DORA metrics, service-specific CLI binaries provide deterministic access to open APIs, MCP servers and skills expose those CLIs to agents with typed tool shape, and a macOS Keychain-backed secrets dashboard injects credentials only at runtime.
 
